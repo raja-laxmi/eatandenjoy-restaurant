@@ -734,10 +734,20 @@ body {
 
   .gallery-container {
     grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
   }
 
   .gallery-item.large {
     grid-row: span 1;
+  }
+
+  .gallery-item img {
+    min-height: 220px;
+  }
+
+  .overlay h3 {
+    padding: 0 14px;
+    text-align: center;
   }
 }
 
@@ -829,10 +839,31 @@ body {
 
   .gallery-container {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .gallery-item {
+    min-height: 220px;
+  }
+
+  .gallery-item.large {
+    grid-row: span 1;
   }
 
   .gallery-title h2 {
     font-size: 2.2rem;
+  }
+
+  .gallery-title p {
+    font-size: 0.95rem;
+    max-width: 100%;
+  }
+
+  .overlay h3 {
+    font-size: 1.2rem;
+    padding: 0 16px;
+    text-align: center;
+    line-height: 1.3;
   }
 
   .modal-panel {

@@ -3,35 +3,35 @@ const menuItems = {
     title: 'Chicken Biryani',
     description: 'Tender chicken, fluffy basmati rice, caramelized onions, saffron aroma, and a rich blend of Hyderabad spices.',
     price: '₹399',
-    image: 'chickenbiryani.png',
+    image: 'chickenbiryani.webp',
     rating: 4.9
   },
   'mutton-biryani': {
     title: 'Mutton Biryani',
     description: 'Slow-cooked mutton layered over fragrant rice with mint, coriander, and a bold spice profile.',
     price: '₹499',
-    image: 'muttonbiryani.png',
+    image: 'muttonbiryani.webp',
     rating: 4.8
   },
   'chicken-kebab': {
     title: 'Chicken Kebab',
     description: 'Char-grilled kebabs with a smoky exterior, soft interior, and a warm tandoori spice finish.',
     price: '₹299',
-    image: 'chickenkebab.png',
+    image: 'chickenkebab.webp',
     rating: 4.7
   },
   'mutton-kola': {
     title: 'Mutton Kola Urundai',
     description: 'Spiced mutton meatballs simmered in rich curry and served with fragrant biryani rice.',
     price: '₹249',
-    image: 'muttonkola.png',
+    image: 'muttonkola.webp',
     rating: 4.9
   },
   'apricot-delight': {
     title: 'Apricot Delight',
     description: 'Sweet apricot medley with creamy textures, a perfect finish for your meal.',
     price: '₹199',
-    image: 'apricot.png',
+    image: 'apricot.webp',
     rating: 5.0
   }
 };
